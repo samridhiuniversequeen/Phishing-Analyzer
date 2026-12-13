@@ -66,4 +66,4 @@ The analyzer checks URLs for six suspicious indicators:
 This project uses basic heuristic based detection. It is intended for educational purposes and does not guarantee that a URL is safe or malicious. A low risk result does not mean a website is trustworthy.
 
 ## Author
-Created as a beginner friendly Python cybersecurity project to explore URL analysis and basic phishing detection.
+Samridhi created as a beginner friendly Python cybersecurity project to explore URL analysis and basic phishing detection.
